@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "signIn": "Sign In",
+    "signInTitle": "Sign In",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create account",
+    "resetPassword": "Reset Password",
+    "resetPasswordTitle": "Reset Password",
+    "resetPasswordDescription": "Enter your email to reset your password",
+    "resend": "Resend",
+    "sendResetLink": "Send Reset Link",
+    "createNewPasswordTitle": "Set Password",
+    "createNewPasswordDescription": "Enter a new password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPasswordPlaceholder": "Confirm password",
+    "resetPasswordButton": "Reset Password"
+  }
+}

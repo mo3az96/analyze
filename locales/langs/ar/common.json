@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signInTitle": "تسجيل الدخول",
+    "emailPlaceholder": "أدخل البريد الألكترونى",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "createAccount": "انشئ حساب",
+    "resetPassword": "تعيين كلمة المرور",
+    "resetPasswordTitle": "تعيين كلمة المرور",
+    "resetPasswordDescription": "أدخل بريدك الألكترونى لإعادة تعيين كلمة مرورك",
+    "resend": "إعادة الأرسال",
+    "sendResetLink": "إرسل لينك إعادة التعيين",
+    "createNewPasswordTitle": "تعيين كلمة المرور",
+    "createNewPasswordDescription": "أدخل كلمة مرور جديدة",
+    "newPasswordPlaceholder": "أدخل كلمة المرور الجديده",
+    "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+    "resetPasswordButton": "إعادة تعيين كلمة المرور"
+  }
+}
